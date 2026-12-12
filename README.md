@@ -9,8 +9,7 @@ Plugins for [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
 | Plugin | What it does |
 |--------|-------------|
-| [Status Hub](#status-hub) | Track PRs, calendar, Slack, stocks, music in your statusline |
-| [TradingView](#tradingview) | AI-powered market screening via 75+ indicators |
+| [Status Hub](#status-hub) | Track PRs, calendar, Slack, music in your statusline |
 | [Brain](#brain) | Three-layer knowledge capture: project docs, personal vault, optional team vault |
 | [mdbrowser](#mdbrowser) | Browse any URL as clean markdown |
 | [Vibes](#vibes) | Sentiment-driven musical phrases on task completion |
@@ -45,35 +44,6 @@ Alerts appear non-blocking; `/hub-ack` gives smart context-aware actions (merge 
 ```
 
 → [Full documentation](plugins/claude-status-hub)
-
----
-
-## TradingView
-
-**AI-powered market screening, without leaving the terminal.**
-
-Screen stocks, forex, crypto, and ETFs using TradingView's 75+ fundamental and technical indicators. Check market regime across global indexes before running a screening strategy.
-
-```
-/market-regime
-
-┌─────────────────────┬──────────┬──────────┬───────────┬────────┐
-│ Index               │ Price    │ ATH      │ Drawdown  │ Status │
-├─────────────────────┼──────────┼──────────┼───────────┼────────┤
-│ Nasdaq Composite    │ 19,864   │ 20,173   │ -1.53%    │ 🟢     │
-│ OMX Stockholm 30    │ 2,547    │ 2,601    │ -2.08%    │ 🟢     │
-│ Nikkei 225          │ 38,026   │ 42,426   │ -10.37%   │ 🔴     │
-└─────────────────────┴──────────┴──────────┴───────────┴────────┘
-```
-
-**Install:**
-```bash
-/plugin marketplace add fiale-plus/fiale-claude-plugins
-/plugin install tradingview
-/market-regime
-```
-
-→ [Full documentation](plugins/tradingview)
 
 ---
 
@@ -197,6 +167,12 @@ Developer security and productivity skills — supply chain hardening across npm
 ```
 
 → [Full documentation](plugins/fiale-awesome-skills)
+
+---
+
+## Disclaimer
+
+This is an **unofficial**, community-maintained collection of plugins for Claude Code. It is **not affiliated with, endorsed by, or sponsored by Anthropic**.
 
 ---
 
