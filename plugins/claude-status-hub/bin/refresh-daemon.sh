@@ -17,7 +17,7 @@ PLUGIN_ROOT="${CLAUDE_PLUGIN_ROOT:-$(dirname "$(dirname "$0")")}"
 MUSIC_SKILL="${PLUGIN_ROOT}/skills/hub-refresh-music.md"
 FULL_SKILL="${PLUGIN_ROOT}/skills/hub-refresh.md"
 PR_SCRIPT="${PLUGIN_ROOT}/bin/refresh-prs.sh"
-FULL_ALLOWED="Read,Write,Bash,mcp__claude-in-chrome__*,mcp__plugin_sentry_sentry__*,mcp__tradingview__*"
+FULL_ALLOWED="Read,Write,Bash,mcp__claude-in-chrome__*,mcp__plugin_sentry_sentry__*"
 
 # Semver comparison: returns 0 if $1 > $2
 version_gt() {

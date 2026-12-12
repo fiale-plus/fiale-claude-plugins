@@ -65,7 +65,7 @@ ${CLAUDE_PLUGIN_ROOT}/bin/update-bridge.sh '<service>' '<icon>' '<title>' '<arti
 
 ### Important
 
-- This is a FAST refresh - no PR checks, no Sentry, no finance
+- This is a FAST refresh - no PR checks, no Sentry
 - If Chrome tab is not accessible, fail silently
 - Preserve foreground array exactly as-is
 - Update timestamp so statusline knows data is fresh

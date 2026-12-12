@@ -5,7 +5,7 @@
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-blueviolet)](https://docs.anthropic.com/en/docs/claude-code)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../../LICENSE)
 
-Track PRs, calendar, Slack, stocks, music—all surfaced in your Claude Code statusline.
+Track PRs, calendar, Slack, music—all surfaced in your Claude Code statusline.
 
 ## The Workflow
 
@@ -14,7 +14,7 @@ Status Hub follows a simple paradigm:
 ```
 /hub-setup          →  Configure statusline integration
        ↓
-/hub-<service>      →  Add monitors (PRs, calendar, slack, finance)
+/hub-<service>      →  Add monitors (PRs, calendar, slack)
        ↓
 [statusline alert]  →  Non-blocking notification appears
        ↓
@@ -98,20 +98,6 @@ You started `/hub-focus` for 2 hours. Statusline shows: `🔕 Focus 45m | 💬 @
 
 You pick option 2. Boss gets the message. You stay in flow.
 
-### Stock Price Alert
-
-Statusline shows: `📈 AAPL +5.2%`
-
-```
-/hub-ack
-
-📊 AAPL crossed your 5% alert threshold
-
-   Current: $245.50 (+5.2% today)
-
-   [1] Dismiss
-   [2] Update threshold
-```
 
 ## Quick Start
 
@@ -190,17 +176,6 @@ Statusline shows: `📈 AAPL +5.2%`
 | **Ack actions** | Take break (+ set Slack status), snooze, end focus, quick reply to VIP |
 | **Setup** | `/hub-focus` |
 
-### Finance
-
-| Aspect | Details |
-|--------|---------|
-| **Track** | Stock/crypto prices (AAPL, BTC, etc.) |
-| **Alert when** | Price moves beyond threshold (default 5%) |
-| **Ack actions** | Dismiss, update threshold |
-| **Setup** | `/hub-finance` |
-
-*Requires tradingview plugin for market data.*
-
 ### Music
 
 | Aspect | Details |
@@ -246,7 +221,6 @@ Colors shift green → yellow → red as usage climbs.
 | `/hub-play <query>` | Search and play music (pause/resume/skip) |
 | `/hub-music` | Configure contextual music reactions |
 | `/hub-focus` | Start focus mode with calendar awareness |
-| `/hub-finance` | Track stocks and crypto in statusline |
 | `/hub-context` | Configure context window bar display |
 | `/hub-quota` | Configure daily quota usage display |
 | `/hub-custom` | Track any service via MCP or browser |

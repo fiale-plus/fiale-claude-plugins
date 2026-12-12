@@ -36,7 +36,6 @@ Find items with `hasAlert: true`.
 | calendar | hub-ack-calendar.md |
 | focus | hub-ack-focus.md |
 | slack | hub-ack-slack.md |
-| finance | Just dismiss |
 
 Check for user-authored `.user.md` variants too.
 

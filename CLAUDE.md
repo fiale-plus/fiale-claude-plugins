@@ -33,7 +33,6 @@ plugins/
 │   ├── skills/              # Reusable workflows (.md files)
 │   ├── hooks/               # Lifecycle hooks (hooks.json + refresh.sh)
 │   └── tests/               # Test suite with fixtures
-└── tradingview/             # Finance plugin - market screening via MCP
 ```
 
 ### Data Flow
@@ -125,14 +124,12 @@ args: arguments (optional)
 - **GitHub CLI (`gh`)** - PR status queries
 - **Claude in Chrome MCP** - Browser automation (calendar, music, Slack)
 - **jq** - JSON processing
-- **TradingView MCP** - Market screening (required by tradingview plugin)
 
 ## Plugin Installation
 
 ```bash
 /plugin marketplace add fiale-plus/fiale-claude-plugins
 /plugin install claude-status-hub
-/plugin install tradingview
 ```
 
 ## Version Bumping
